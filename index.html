@@ -3,585 +3,273 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Udit Malhotra — MBA Business Analytics student and aspiring Data Analyst.">
-  <meta name="theme-color" content="#07110f">
-  <title>Udit Malhotra | Business Analytics Portfolio</title>
-
+  <meta name="description" content="Udit Malhotra is an MBA Business Analytics student and aspiring Data Analyst. Explore his SQL, Excel, data preparation, reporting and business strategy work.">
+  <meta name="theme-color" content="#101a18">
+  <meta property="og:title" content="Udit Malhotra | Data Analytics Portfolio">
+  <meta property="og:description" content="Business-minded aspiring Data Analyst showcasing SQL, Excel, data preparation and analytical projects.">
+  <meta property="og:type" content="website">
+  <title>Udit Malhotra | Data Analytics Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <style>
+    :root{color-scheme:dark;--bg:#101a18;--bg-soft:#14211e;--panel:#192925;--panel-2:#1d302b;--line:rgba(211,232,222,.13);--text:#edf5f0;--muted:#a9bbb2;--soft:#71877d;--accent:#c9f36a;--accent-ink:#172014;--mint:#8bd8b0;--max:1160px;--mono:"DM Mono",monospace;--sans:"Manrope",system-ui,sans-serif;--shadow:0 22px 70px rgba(0,0,0,.22)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.7 var(--sans);-webkit-font-smoothing:antialiased}body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 78% 7%,rgba(139,216,176,.10),transparent 34%),radial-gradient(ellipse at 4% 45%,rgba(201,243,106,.055),transparent 30%)}a{color:inherit}button,a{-webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.container{width:min(var(--max),calc(100% - 48px));margin-inline:auto}.eyebrow{font:500 11px/1.4 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--mint)}
+    .site-header{position:sticky;top:0;z-index:20;background:rgba(16,26,24,.86);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav-wrap{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:800;letter-spacing:-.04em}.brand-mark{width:35px;height:35px;border-radius:11px;display:grid;place-items:center;background:var(--accent);color:var(--accent-ink);font:500 12px var(--mono)}.brand-name{font-size:15px}.brand-name span{color:var(--accent)}.nav-links{display:flex;align-items:center;gap:27px}.nav-links a{color:var(--muted);text-decoration:none;font-size:12px;font-weight:700;transition:color .2s}.nav-links a:hover{color:var(--accent)}.nav-links .nav-contact{color:var(--accent);border:1px solid rgba(201,243,106,.45);padding:9px 14px;border-radius:999px}.menu-toggle{display:none;border:1px solid var(--line);background:var(--panel);color:var(--text);width:42px;height:42px;border-radius:12px;font-size:20px}
+    .hero{padding:104px 0 80px;position:relative;overflow:hidden}.hero-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(300px,.88fr);align-items:center;gap:66px}.availability{display:inline-flex;align-items:center;gap:9px;padding:8px 13px;border:1px solid var(--line);border-radius:999px;background:rgba(25,41,37,.65);color:var(--muted);font:11px var(--mono);letter-spacing:.04em}.availability:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(201,243,106,.12)}.hero h1{font-size:clamp(48px,7vw,82px);line-height:.99;letter-spacing:-.075em;margin:28px 0 17px;font-weight:800}.hero h1 span{color:var(--accent)}.hero h2{font-size:clamp(20px,2.5vw,28px);line-height:1.35;letter-spacing:-.045em;margin:0;color:#d6e5dc;font-weight:600}.hero h2 em{font-style:normal;color:var(--mint)}.hero-copy{max-width:650px}.hero-description{max-width:610px;color:var(--muted);font-size:15px;margin:23px 0 29px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px}.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:47px;padding:0 18px;border:1px solid var(--line);border-radius:10px;text-decoration:none;font-size:12px;font-weight:800;transition:transform .2s,border-color .2s,background .2s}.button:hover{transform:translateY(-2px);border-color:rgba(201,243,106,.55)}.button-primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}.button-primary:hover{background:#d6ff83}.button-quiet{background:rgba(25,41,37,.55);color:var(--text)}.hero-social{display:flex;gap:18px;margin-top:25px}.hero-social a{font:11px var(--mono);color:var(--soft);text-decoration:none}.hero-social a:hover{color:var(--accent)}
+    .visual-card{position:relative;padding:22px;border:1px solid rgba(201,243,106,.18);border-radius:22px;background:linear-gradient(145deg,rgba(29,48,43,.95),rgba(19,32,29,.95));box-shadow:var(--shadow);transform:rotate(1.2deg)}.visual-card:before{content:"";position:absolute;inset:-14px 22px 22px -14px;border:1px solid rgba(139,216,176,.13);border-radius:22px;z-index:-1}.visual-top{display:flex;justify-content:space-between;align-items:center;color:var(--soft);font:10px var(--mono);letter-spacing:.1em}.visual-pill{color:var(--accent);border:1px solid rgba(201,243,106,.25);padding:5px 9px;border-radius:99px}.visual-title{font-size:21px;letter-spacing:-.05em;font-weight:800;margin:27px 0 4px}.visual-sub{font:10px var(--mono);color:var(--soft)}.chart{height:150px;margin:22px 0 17px;display:flex;align-items:end;gap:10px;padding:12px 10px 0;border-bottom:1px solid var(--line);background:repeating-linear-gradient(to bottom,transparent 0,transparent 36px,rgba(211,232,222,.07) 37px)}.bar-col{flex:1;display:flex;flex-direction:column;justify-content:end;align-items:center;height:100%;gap:8px}.bar-col i{display:block;width:100%;max-width:27px;border-radius:6px 6px 2px 2px;background:linear-gradient(180deg,var(--accent),rgba(139,216,176,.55));height:var(--h);opacity:.9}.bar-col span{font:9px var(--mono);color:var(--soft)}.visual-bottom{display:grid;grid-template-columns:1fr 1fr;gap:10px}.visual-metric{padding:12px;border:1px solid var(--line);border-radius:12px;background:rgba(16,26,24,.4)}.visual-metric strong{display:block;font-size:19px;letter-spacing:-.05em}.visual-metric span{font:9px var(--mono);color:var(--soft);text-transform:uppercase;letter-spacing:.08em}
+    .quick-facts{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(20,33,30,.55)}.facts-grid{display:grid;grid-template-columns:repeat(4,1fr)}.fact{padding:23px 22px;border-right:1px solid var(--line)}.fact:first-child{padding-left:0}.fact:last-child{border:0}.fact strong{display:block;font-size:18px;letter-spacing:-.04em}.fact span{display:block;color:var(--soft);font:10px var(--mono);text-transform:uppercase;letter-spacing:.08em;margin-top:4px}
+    section.section{padding:94px 0;border-bottom:1px solid var(--line)}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:36px}.section-index{font:11px var(--mono);color:var(--accent);letter-spacing:.12em}.section-title{font-size:clamp(31px,4vw,46px);letter-spacing:-.065em;line-height:1.1;margin:10px 0 0}.section-intro{max-width:480px;color:var(--muted);font-size:13px;margin:0}.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px}.about-copy p{color:var(--muted);font-size:15px;margin:0 0 17px}.about-copy p strong{color:var(--text)}.principles{display:grid;grid-template-columns:1fr 1fr;gap:12px}.principle{padding:19px;border:1px solid var(--line);border-radius:14px;background:rgba(25,41,37,.48)}.principle b{display:block;font-size:13px;margin-bottom:5px}.principle span{display:block;color:var(--soft);font-size:11px;line-height:1.6}
+    .skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.skill-card{padding:21px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,rgba(25,41,37,.9),rgba(20,33,30,.75))}.skill-card .skill-num{font:10px var(--mono);color:var(--accent)}.skill-card h3{font-size:16px;letter-spacing:-.04em;margin:18px 0 9px}.skill-card p{font-size:11px;color:var(--muted);margin:0;line-height:1.75}.skill-state{display:inline-flex;margin-top:16px;padding:5px 8px;border-radius:6px;background:rgba(201,243,106,.09);color:var(--accent);font:9px var(--mono);text-transform:uppercase;letter-spacing:.06em}.skill-state.learning{background:rgba(139,216,176,.08);color:var(--mint)}.tool-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.tool-chip{border:1px solid var(--line);border-radius:7px;padding:6px 10px;color:var(--muted);font:10px var(--mono)}
+    .project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.project-card{position:relative;display:flex;flex-direction:column;min-height:300px;padding:24px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,rgba(25,41,37,.94),rgba(20,33,30,.78));transition:transform .25s,border-color .25s}.project-card:hover{transform:translateY(-4px);border-color:rgba(201,243,106,.35)}.project-top{display:flex;align-items:center;justify-content:space-between;gap:12px}.project-type{font:10px var(--mono);color:var(--accent);text-transform:uppercase;letter-spacing:.1em}.project-number{font:11px var(--mono);color:var(--soft)}.project-card h3{font-size:21px;letter-spacing:-.05em;margin:26px 0 10px}.project-card>p{font-size:12px;color:var(--muted);margin:0 0 17px}.project-detail{padding:13px 14px;margin-top:auto;border-left:2px solid rgba(201,243,106,.55);background:rgba(16,26,24,.48);border-radius:0 9px 9px 0}.project-detail b{display:block;font:10px var(--mono);color:var(--mint);text-transform:uppercase;letter-spacing:.08em;margin-bottom:5px}.project-detail span{display:block;color:var(--muted);font-size:11px;line-height:1.65}.project-tags{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0}.project-tags span{font:9px var(--mono);color:var(--soft);border:1px solid var(--line);padding:4px 8px;border-radius:99px}.project-link{display:inline-flex;align-items:center;gap:7px;margin-top:14px;color:var(--accent);text-decoration:none;font-size:11px;font-weight:800}.project-link:hover{text-decoration:underline}.project-note{color:var(--soft);font-size:11px;margin-top:18px}
+    .learning-strip{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:18px}.learning-box{padding:21px;border:1px solid var(--line);border-radius:14px;background:rgba(20,33,30,.65)}.learning-box h3{font-size:14px;margin:0 0 7px}.learning-box p{font-size:11px;color:var(--muted);margin:0}
+    .timeline{position:relative;display:grid;gap:0;margin-top:8px}.timeline:before{content:"";position:absolute;left:8px;top:10px;bottom:20px;width:1px;background:var(--line)}.timeline-item{position:relative;padding:0 0 30px 36px}.timeline-item:before{content:"";position:absolute;left:3px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px rgba(201,243,106,.09)}.timeline-date{font:10px var(--mono);color:var(--accent);letter-spacing:.07em}.timeline-item h3{font-size:16px;letter-spacing:-.03em;margin:5px 0}.timeline-item p{max-width:720px;color:var(--muted);font-size:12px;margin:0}.timeline-item .subline{color:var(--soft);font-size:11px;margin-bottom:6px}
+    .cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.cert-card{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:rgba(25,41,37,.62);transition:transform .22s,border-color .22s}.cert-card:hover{transform:translateY(-3px);border-color:rgba(201,243,106,.42)}.cert-thumb{position:relative;display:block;width:100%;aspect-ratio:16/11;overflow:hidden;background:#0f1816;border-bottom:1px solid var(--line);cursor:pointer;padding:0;border-top:0;border-left:0;border-right:0}.cert-thumb img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;transition:transform .35s ease}.cert-card:hover .cert-thumb img{transform:scale(1.03)}.cert-thumb-badge{position:absolute;right:10px;bottom:10px;padding:4px 8px;border-radius:6px;background:rgba(16,26,24,.88);border:1px solid rgba(201,243,106,.35);color:var(--accent);font:500 9px var(--mono);letter-spacing:.06em}.cert-body{display:flex;flex-direction:column;flex:1;padding:16px 18px 18px}.cert-provider{font:10px var(--mono);color:var(--mint);text-transform:uppercase;letter-spacing:.09em}.cert-card h3{font-size:13.5px;line-height:1.45;margin:8px 0 6px}.cert-meta{font:10px var(--mono);color:var(--soft);margin:0}.cert-links{display:flex;flex-wrap:wrap;gap:14px;margin-top:auto;padding-top:14px}.cert-link{display:inline-flex;align-items:center;gap:5px;color:var(--accent);text-decoration:none;font:700 11px var(--sans);background:none;border:0;padding:0;cursor:pointer}.cert-link:hover{text-decoration:underline}.cert-link.muted-link{color:var(--muted);font-weight:600}.cert-link.muted-link:hover{color:var(--mint)}.cert-pending{margin-top:auto;padding-top:14px;font:10px var(--mono);color:var(--soft)}.cert-note{font-size:10px;color:var(--soft);margin:16px 0 0}
+    .lightbox{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(8,14,12,.88);backdrop-filter:blur(8px)}.lightbox.open{display:flex}.lightbox-box{position:relative;max-width:min(900px,95vw);max-height:90vh;border:1px solid rgba(201,243,106,.35);border-radius:14px;background:var(--panel);overflow:hidden;box-shadow:var(--shadow)}.lightbox-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line);font-size:12px;font-weight:700}.lightbox-close{border:1px solid var(--line);background:var(--bg);color:var(--text);width:30px;height:30px;border-radius:8px;cursor:pointer;font-size:17px;line-height:1}.lightbox-close:hover{border-color:var(--accent);color:var(--accent)}.lightbox-img{display:block;max-width:100%;max-height:78vh;object-fit:contain;background:#0c1412}
+    .contact-panel{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;padding:34px;border:1px solid rgba(201,243,106,.22);border-radius:19px;background:radial-gradient(ellipse at 100% 0,rgba(201,243,106,.08),transparent 42%),var(--panel)}.contact-panel h2{font-size:clamp(30px,4vw,45px);line-height:1.1;letter-spacing:-.065em;margin:12px 0}.contact-panel p{max-width:480px;color:var(--muted);font-size:13px}.contact-links{display:grid;gap:10px;align-content:center}.contact-link{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:13px 15px;border:1px solid var(--line);border-radius:10px;text-decoration:none;font-size:12px}.contact-link span:first-child{color:var(--soft);font:10px var(--mono);text-transform:uppercase}.contact-link:hover{border-color:rgba(201,243,106,.45);color:var(--accent)}.footer{padding:25px 0;color:var(--soft);font:10px var(--mono)}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.back-top{color:var(--accent);text-decoration:none}
+    .reveal{opacity:0;transform:translateY(16px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+    @media(max-width:900px){.hero-grid{gap:36px;grid-template-columns:1fr  .8fr}.skill-grid{grid-template-columns:repeat(2,1fr)}.about-grid{gap:34px}.facts-grid{grid-template-columns:repeat(2,1fr)}.fact:nth-child(2){border-right:0}.fact:nth-child(3){padding-left:0}.fact:nth-child(1),.fact:nth-child(2){border-bottom:1px solid var(--line)}}
+    @media(max-width:700px){.container{width:min(100% - 34px,var(--max))}.nav-wrap{min-height:68px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:67px;left:0;right:0;padding:17px 22px 22px;background:#101a18;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links a{padding:12px 2px;border-bottom:1px solid var(--line)}.nav-links .nav-contact{border:0;padding:12px 2px}.hero{padding:68px 0 58px}.hero-grid{grid-template-columns:1fr;gap:48px}.hero h1{font-size:clamp(48px,14vw,72px)}.visual-card{max-width:440px;margin:0 auto;width:100%}.facts-grid{grid-template-columns:repeat(2,1fr)}section.section{padding:68px 0}.section-heading{display:block}.section-intro{margin-top:15px}.about-grid{grid-template-columns:1fr}.project-grid{grid-template-columns:1fr}.cert-grid{grid-template-columns:repeat(2,1fr)}.learning-strip{grid-template-columns:1fr}.contact-panel{grid-template-columns:1fr;gap:22px;padding:25px}.fact{padding:17px 12px}.fact:first-child,.fact:nth-child(3){padding-left:0}}
+    @media(max-width:420px){.skill-grid{grid-template-columns:1fr}.principles{grid-template-columns:1fr 1fr}.cert-grid{grid-template-columns:1fr}.hero-actions .button{width:100%}.visual-card{padding:17px}.facts-grid{grid-template-columns:1fr 1fr}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+    /* Refined visual layer */
+    :root{--accent:#d4ff73;--mint:#8ce6c0;--panel:#172923;--line:rgba(211,232,222,.16);--shadow:0 28px 90px rgba(0,0,0,.32)}
+    body{background:linear-gradient(145deg,#0c1513 0%,#101d19 48%,#0d1714 100%)}
+    body:before{background:radial-gradient(ellipse at 82% 4%,rgba(140,230,192,.14),transparent 32%),radial-gradient(ellipse at 5% 32%,rgba(212,255,115,.075),transparent 28%),radial-gradient(ellipse at 50% 100%,rgba(42,104,79,.12),transparent 42%)}
+    .site-header{background:rgba(10,19,16,.82);border-bottom-color:rgba(211,232,222,.12)}
+    .brand-mark{box-shadow:0 8px 24px rgba(212,255,115,.18)}
+    .nav-links a{transition:color .2s,transform .2s}
+    .nav-links a:hover{transform:translateY(-1px)}
+    .hero{padding-top:116px;padding-bottom:94px}
+    .hero:after{content:"";position:absolute;width:420px;height:420px;right:-210px;top:20px;border:1px solid rgba(212,255,115,.08);border-radius:50%;box-shadow:0 0 0 45px rgba(212,255,115,.018),0 0 0 95px rgba(212,255,115,.012);pointer-events:none}
+    .availability{background:rgba(212,255,115,.055);border-color:rgba(212,255,115,.22)}
+    .hero h1{ text-shadow:0 12px 45px rgba(0,0,0,.25)}
+    .hero h1 span{ text-shadow:0 0 38px rgba(212,255,115,.22)}
+    .button{border-radius:999px;padding-inline:22px}
+    .button-primary{box-shadow:0 10px 30px rgba(212,255,115,.13)}
+    .visual-card{background:linear-gradient(145deg,rgba(34,58,48,.96),rgba(15,29,24,.98));border-color:rgba(212,255,115,.25);box-shadow:0 32px 90px rgba(0,0,0,.34),inset 0 1px rgba(255,255,255,.04)}
+    .visual-card:after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(120deg,rgba(255,255,255,.055),transparent 35%);pointer-events:none}
+    .quick-facts{background:rgba(19,35,29,.72);backdrop-filter:blur(8px)}
+    .fact strong{color:#f4faef}
+    section.section{position:relative}
+    .section-heading{margin-bottom:42px}
+    .section-title{ text-wrap:balance}
+    .principle,.skill-card,.project-card,.learning-box{background:linear-gradient(145deg,rgba(28,48,40,.84),rgba(17,31,25,.82));box-shadow:0 14px 38px rgba(0,0,0,.10);transition:transform .24s,border-color .24s,box-shadow .24s}
+    .principle:hover,.skill-card:hover,.project-card:hover,.learning-box:hover{transform:translateY(-4px);border-color:rgba(212,255,115,.35);box-shadow:0 22px 48px rgba(0,0,0,.2)}
+    .skill-card{min-height:235px}
+    .skill-card h3{font-size:18px}
+    .skill-state{border-radius:999px}
+    .tool-chip{border-radius:999px;background:rgba(255,255,255,.018)}
+    .project-card{border-radius:18px;padding:27px;min-height:330px}
+    .project-top{margin-bottom:20px}
+    .project-type{color:var(--mint)}
+    .project-number{border-radius:999px;background:rgba(212,255,115,.07);padding:5px 9px}
+    .project-card h3{font-size:22px;line-height:1.25}
+    .project-detail{border-left:2px solid rgba(212,255,115,.28);padding-left:13px}
+    .project-tags span{border-radius:999px;background:rgba(255,255,255,.025)}
+    .cert-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .cert-card{border-radius:17px;background:linear-gradient(155deg,rgba(30,52,43,.94),rgba(15,28,23,.94));box-shadow:0 16px 42px rgba(0,0,0,.16)}
+    .cert-thumb{aspect-ratio:16/10;background:#e9eee9}
+    .cert-thumb img{object-fit:contain;background:#e9eee9;padding:5px}
+    .cert-thumb-badge{border-radius:999px;backdrop-filter:blur(10px)}
+    .cert-body{padding:19px 20px 21px}
+    .cert-provider{color:var(--mint)}
+    .cert-card h3{font-size:14px;line-height:1.55}
+    .cert-link{font-size:12px}
+    .cert-pending{border-top:1px dashed var(--line);margin-top:15px}
+    .timeline-item:before{box-shadow:0 0 0 6px rgba(212,255,115,.10),0 0 20px rgba(212,255,115,.15)}
+    .timeline-date{font-weight:500}
+    .contact-panel{border-radius:24px;background:radial-gradient(ellipse at 95% 0,rgba(212,255,115,.10),transparent 42%),linear-gradient(135deg,#1b3028,#111e19);box-shadow:0 24px 70px rgba(0,0,0,.2)}
+    .contact-link{border-radius:13px;background:rgba(255,255,255,.025);transition:border-color .2s,transform .2s}
+    .contact-link:hover{transform:translateX(3px)}
+    .footer{color:#82968b}
+    @media(max-width:900px){.cert-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:700px){.hero{padding-top:76px;padding-bottom:68px}.hero:after{width:260px;height:260px;right:-180px;top:10px}.project-card{padding:22px;min-height:0}.cert-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:480px){.cert-grid{grid-template-columns:1fr}.cert-thumb{aspect-ratio:16/9}.hero-social{flex-wrap:wrap}.section-heading{margin-bottom:28px}}
+
+
+    /* Certificate cards: designed to look complete even without image previews */
+    .cert-visual{height:142px;position:relative;display:flex;flex-direction:column;justify-content:space-between;padding:20px 22px;overflow:hidden;background:radial-gradient(circle at 82% 18%,rgba(212,255,115,.19),transparent 31%),linear-gradient(135deg,#203b30,#10211b);border-bottom:1px solid rgba(212,255,115,.18)}
+    .cert-visual:after{content:"";position:absolute;width:150px;height:150px;border:1px solid rgba(212,255,115,.16);border-radius:50%;right:-35px;bottom:-85px;box-shadow:0 0 0 22px rgba(212,255,115,.025),0 0 0 45px rgba(212,255,115,.018)}
+    .cert-visual-icon{font:700 34px var(--mono);color:var(--accent);line-height:1}
+    .cert-visual-label{font:10px var(--mono);letter-spacing:.14em;color:#b9d9c8}
+    .cert-visual-mark{position:absolute;right:18px;top:17px;color:rgba(235,247,239,.38);font:11px var(--mono)}
+    .cert-card{min-height:290px}.cert-body{gap:2px}.cert-card h3{font-size:14px}.cert-links{padding-top:18px}.cert-link-muted{color:var(--soft);font-weight:500;cursor:default}.cert-note{font-size:11px;line-height:1.7}
+    @media(max-width:700px){.cert-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:480px){.cert-grid{grid-template-columns:1fr}.cert-visual{height:128px}}
+
+  </style>
 </head>
-
 <body>
-  <div class="ambient ambient-one"></div>
-  <div class="ambient ambient-two"></div>
-
-  <header class="topbar">
-    <a class="brand" href="#home">
-      <span class="brand-mark">UM</span>
-      <span>PORTFOLIO<span class="brand-dot">.</span></span>
-    </a>
-
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-
-    <nav class="nav">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#experience">Freelance</a>
-      <a href="#journey">Education</a>
-      <a href="#contact" class="nav-cta">Let's connect ↗</a>
-    </nav>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Udit Malhotra home"><span class="brand-mark">UM</span><span class="brand-name">UDIT MALHOTRA<span>.</span></span></a>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">☰</button>
+      <nav class="nav-links" id="primary-navigation" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Journey</a><a href="#certifications">Certifications</a><a class="nav-contact" href="#contact">Contact ↗</a>
+      </nav>
+    </div>
   </header>
 
   <main>
-
-    <!-- HERO -->
-    <section class="hero section" id="home">
-      <div class="hero-copy">
-        <div class="eyebrow">
-          <span class="status-dot"></span>
-          MBA BUSINESS ANALYTICS · LPU
-        </div>
-
-        <p class="hello">HELLO, I'M</p>
-        <h1>Udit Malhotra<span class="accent">.</span></h1>
-
-        <h2>
-          Turning business questions<br>
-          <span class="gradient-text">into data-led decisions.</span>
-        </h2>
-
-        <p class="hero-text">
-          MBA Business Analytics student and aspiring Data Analyst
-          with hands-on practice in SQL, Excel dashboards and data
-          preparation. Interested in using data to understand business
-          performance and support better decisions.
-        </p>
-
-        <div class="hero-actions">
-          <a class="button primary" href="#projects">Explore my work ↘</a>
-          <a class="button secondary" href="#contact">Get in touch</a>
-        </div>
-
-        <div class="hero-meta">
-          <span>GHAZIABAD, INDIA</span>
-          <span class="meta-line"></span>
-          <span>OPEN TO ANALYTICS OPPORTUNITIES</span>
-        </div>
-      </div>
-
-      <div class="hero-art">
-        <div class="orbit orbit-a"></div>
-        <div class="orbit orbit-b"></div>
-
-        <div class="core-card">
-          <div class="core-top">
-            <span>INSIGHT / 001</span>
-            <span class="live-pill">● ANALYTICS</span>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="availability">MBA BUSINESS ANALYTICS · OPEN TO ENTRY-LEVEL OPPORTUNITIES</div>
+          <p class="eyebrow" style="margin:27px 0 0">HELLO, I'M</p>
+          <h1>Udit<br>Malhotra<span>.</span></h1>
+          <h2>Business-minded. <em>Data-focused.</em><br>Curious about what the numbers reveal.</h2>
+          <p class="hero-description">I’m an MBA Business Analytics student building practical capability in SQL and Microsoft Excel. I enjoy structuring data, exploring business performance and communicating what the analysis can tell us.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my projects <span aria-hidden="true">↘</span></a>
+            <a class="button button-quiet" href="mailto:uditmalhotra439@gmail.com?subject=Request%20for%20CV">Request my CV <span aria-hidden="true">↗</span></a>
           </div>
-
-          <div class="chart-title">
-            Business<br>intelligence<span>.</span>
-          </div>
-
-          <div class="bars">
-            <i style="height:34%"></i>
-            <i style="height:51%"></i>
-            <i style="height:43%"></i>
-            <i style="height:72%"></i>
-            <i style="height:60%"></i>
-            <i style="height:88%"></i>
-            <i style="height:76%"></i>
-            <i style="height:100%"></i>
-          </div>
-
-          <div class="chart-foot">
-            <span>DATA → INSIGHT</span>
-            <span>CONTINUOUSLY</span>
-          </div>
+          <div class="hero-social"><a href="https://www.linkedin.com/in/udit-malhotra-9ab65630" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a><a href="https://github.com/uditmalhotra439-ux" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a href="mailto:uditmalhotra439@gmail.com">EMAIL ↗</a></div>
         </div>
-
-        <div class="float-tag tag-one">SQL ↗</div>
-        <div class="float-tag tag-two">EXCEL ✳</div>
-        <div class="float-tag tag-three">POWER BI ▥</div>
-      </div>
-
-      <div class="scroll-note">SCROLL TO EXPLORE ↓</div>
-    </section>
-
-    <section class="ticker">
-      <div>
-        BUSINESS THINKING ✳ DATA ANALYSIS ✳ EXCEL REPORTING ✳
-        SQL ✳ BUSINESS INTELLIGENCE ✳
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="section about" id="about">
-      <div class="section-label">01 / ABOUT ME</div>
-
-      <div class="section-grid">
-        <div>
-          <h2 class="section-title">
-            Curious about the<br>
-            <span class="muted">story behind data.</span>
-          </h2>
-        </div>
-
-        <div class="about-copy">
-          <p class="lead">
-            I am an MBA Business Analytics student at Lovely
-            Professional University with a BBA background,
-            targeting entry-level Data Analyst and Business Analyst roles.
-          </p>
-
-          <p>
-            I have hands-on experience with SQL querying and
-            Excel-based dashboarding and data preparation.
-            My work includes analysing sales and profit performance,
-            cleaning raw datasets and preparing summary reports.
-          </p>
-
-          <p>
-            I am currently building my Power BI and Python skills
-            while applying my spreadsheet knowledge to freelance
-            data-cleaning work. I value accuracy, structured
-            problem-solving and clear communication.
-          </p>
-
-          <div class="stat-row">
-            <div>
-              <strong>2025</strong>
-              <span>BBA GRADUATION</span>
-            </div>
-            <div>
-              <strong>MBA</strong>
-              <span>BUSINESS ANALYTICS</span>
-            </div>
-            <div>
-              <strong>40%</strong>
-              <span>LPUNEST SCHOLARSHIP</span>
-            </div>
+        <div class="visual-card reveal" aria-label="Decorative data analytics illustration">
+          <div class="visual-top"><span>ANALYTICS NOTEBOOK / 01</span><span class="visual-pill">DATA → INSIGHT</span></div>
+          <div class="visual-title">Look beyond<br>the numbers.</div>
+          <div class="visual-sub">A SIMPLE ANALYTICAL WORKFLOW</div>
+          <div class="chart" aria-hidden="true">
+            <div class="bar-col"><i style="--h:35%"></i><span>01</span></div><div class="bar-col"><i style="--h:58%"></i><span>02</span></div><div class="bar-col"><i style="--h:47%"></i><span>03</span></div><div class="bar-col"><i style="--h:78%"></i><span>04</span></div><div class="bar-col"><i style="--h:64%"></i><span>05</span></div><div class="bar-col"><i style="--h:91%"></i><span>06</span></div><div class="bar-col"><i style="--h:72%"></i><span>07</span></div>
           </div>
+          <div class="visual-bottom"><div class="visual-metric"><strong>SQL</strong><span>Query & explore</span></div><div class="visual-metric"><strong>Excel</strong><span>Prepare & report</span></div></div>
         </div>
       </div>
     </section>
 
-    <!-- SKILLS -->
-    <section class="section skills" id="skills">
-      <div class="section-label">02 / TECHNICAL SKILLS</div>
+    <div class="quick-facts"><div class="container facts-grid">
+      <div class="fact"><strong>MBA</strong><span>Business Analytics · LPU</span></div>
+      <div class="fact"><strong>40%</strong><span>LPUNEST scholarship</span></div>
+      <div class="fact"><strong>SQL + Excel</strong><span>Current focus</span></div>
+      <div class="fact"><strong>Delhi NCR</strong><span>India · Ghaziabad</span></div>
+    </div></div>
 
-      <div class="section-heading">
-        <h2 class="section-title">
-          My analytical <span class="muted">toolkit.</span>
-        </h2>
-        <p>
-          Tools and capabilities developed through coursework,
-          independent practice and project work.
-        </p>
+    <section class="section" id="about"><div class="container">
+      <div class="section-heading reveal"><div><div class="section-index">01 / ABOUT</div><h2 class="section-title">A business lens.<br>A growing analytics toolkit.</h2></div><p class="section-intro">I’m developing the ability to move from a business question to a structured analysis—and explain the result clearly.</p></div>
+      <div class="about-grid">
+        <div class="about-copy reveal"><p>I’m pursuing an <strong>MBA in Business Analytics at Lovely Professional University</strong>, following a BBA from Gitarattan International Business School, IP University.</p><p>My current learning is focused on <strong>SQL and Microsoft Excel</strong>, including query writing, data preparation, PivotTables, Power Query and reporting. Through practice projects, I’m learning how to organise information and use it to understand sales and business performance.</p><p>I’m looking for an opportunity to contribute, learn from experienced teams and strengthen my analytical skills through real business problems.</p></div>
+        <div class="principles reveal"><div class="principle"><b>Start with the question</b><span>Understand the business need before choosing the analysis.</span></div><div class="principle"><b>Respect the data</b><span>Check quality, structure and limitations before interpreting results.</span></div><div class="principle"><b>Make it clear</b><span>Present findings in a way that non-technical teams can use.</span></div><div class="principle"><b>Keep learning</b><span>Build skills through practice, feedback and iteration.</span></div></div>
       </div>
+    </div></section>
 
+    <section class="section" id="skills"><div class="container">
+      <div class="section-heading reveal"><div><div class="section-index">02 / CAPABILITIES</div><h2 class="section-title">Tools I use<br>to work with data.</h2></div><p class="section-intro">A transparent view of my current working skills and the tools I’m actively learning. No inflated proficiency scores.</p></div>
       <div class="skill-grid">
-
-        <article class="skill-card">
-          <div class="skill-icon">SQL</div>
-          <h3>SQL</h3>
-          <p>
-            Filtering, grouping, aggregates, JOINs,
-            HAVING, CASE WHEN and subqueries.
-          </p>
-          <span class="skill-state">WORKING KNOWLEDGE</span>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-icon">X</div>
-          <h3>Microsoft Excel</h3>
-          <p>
-            VLOOKUP, HLOOKUP, INDEX-MATCH, text functions,
-            SUBTOTAL, PivotTables, Power Query and charts.
-          </p>
-          <span class="skill-state">WORKING KNOWLEDGE</span>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-icon">▥</div>
-          <h3>Power BI</h3>
-          <p>
-            Developing skills in dashboards and business visualisation.
-          </p>
-          <span class="skill-state learning">CURRENTLY LEARNING</span>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-icon">Py</div>
-          <h3>Python</h3>
-          <p>
-            Building fundamentals for data handling and analysis.
-          </p>
-          <span class="skill-state learning">CURRENTLY LEARNING</span>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-icon">◎</div>
-          <h3>Analytics & Reporting</h3>
-          <p>
-            Data cleaning, data preparation, dashboards
-            and data interpretation.
-          </p>
-          <span class="skill-state">PRACTICAL APPLICATION</span>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-icon">↗</div>
-          <h3>Soft Skills</h3>
-          <p>
-            Communication, time management and problem-solving.
-          </p>
-          <span class="skill-state">CORE STRENGTHS</span>
-        </article>
-
+        <article class="skill-card reveal"><span class="skill-num">01 / QUERYING</span><h3>SQL</h3><p>Filtering, grouping, aggregate functions, JOINs, HAVING, CASE WHEN and subquery practice.</p><span class="skill-state">Practice experience</span></article>
+        <article class="skill-card reveal"><span class="skill-num">02 / SPREADSHEETS</span><h3>Microsoft Excel</h3><p>VLOOKUP, HLOOKUP, INDEX-MATCH, text functions, SUBTOTAL, PivotTables, Power Query and charts.</p><span class="skill-state">Practice experience</span></article>
+        <article class="skill-card reveal"><span class="skill-num">03 / VISUALISATION</span><h3>Power BI</h3><p>Developing fundamentals in business intelligence and dashboard building.</p><span class="skill-state learning">Currently learning</span></article>
+        <article class="skill-card reveal"><span class="skill-num">04 / PROGRAMMING</span><h3>Python</h3><p>Building foundational knowledge for data handling and analysis.</p><span class="skill-state learning">Currently learning</span></article>
       </div>
-    </section>
+      <div class="tool-row reveal" aria-label="Analytics capabilities"><span class="tool-chip">DATA CLEANING</span><span class="tool-chip">DATA PREPARATION</span><span class="tool-chip">PIVOTTABLES</span><span class="tool-chip">REPORTING</span><span class="tool-chip">CHARTING</span><span class="tool-chip">DATA INTERPRETATION</span><span class="tool-chip">PROBLEM SOLVING</span></div>
+    </div></section>
 
-    <!-- PROJECTS -->
-    <section class="section projects" id="projects">
-      <div class="section-label">03 / PROJECTS</div>
-
-      <div class="section-heading">
-        <h2 class="section-title">
-          Practical work.<br>
-          <span class="muted">Business questions.</span>
-        </h2>
-        <p>
-          Projects focused on analysing business performance,
-          preparing reliable data and answering questions with SQL.
-        </p>
+    <section class="section" id="projects"><div class="container">
+      <div class="section-heading reveal"><div><div class="section-index">03 / SELECTED WORK</div><h2 class="section-title">Projects &<br>practical learning.</h2></div><p class="section-intro">A look at the questions I’ve practised answering with spreadsheets, SQL and business analysis.</p></div>
+      <div class="project-grid">
+        <article class="project-card reveal"><div class="project-top"><span class="project-type">Excel · Practice project</span><span class="project-number">PROJECT 01</span></div><h3>Sales Performance Dashboard</h3><p>Explored sales, profit and profit margin across regions, product categories and sub-categories using sales data.</p><div class="project-detail"><b>Business question</b><span>How does performance vary across regions and product segments, and which areas deserve a closer look?</span></div><div class="project-tags"><span>EXCEL</span><span>PIVOTTABLES</span><span>CHARTS</span><span>SALES ANALYSIS</span></div><div class="project-detail"><b>Work demonstrated</b><span>Summarising sales and profitability measures and comparing performance across business dimensions.</span></div></article>
+        <article class="project-card reveal"><div class="project-top"><span class="project-type">Excel · Practice project</span><span class="project-number">PROJECT 02</span></div><h3>Data Preparation & Reporting</h3><p>Practised organising raw datasets and preparing them for analysis using Excel formulas, Power Query and PivotTables.</p><div class="project-detail"><b>Business question</b><span>How can inconsistent spreadsheet data be made more reliable and easier to summarise?</span></div><div class="project-tags"><span>POWER QUERY</span><span>DATA CLEANING</span><span>FORMULAS</span><span>REPORTING</span></div><div class="project-detail"><b>Work demonstrated</b><span>Duplicate removal, missing-value checks, standardisation and summary reporting.</span></div></article>
+        <article class="project-card reveal"><div class="project-top"><span class="project-type">SQL · Query practice</span><span class="project-number">PROJECT 03</span></div><h3>SQL Query Practice</h3><p>Practised retrieving and summarising records by combining filters, joins, grouping and conditional logic.</p><div class="project-detail"><b>Business question</b><span>How can related records be combined and summarised to answer structured data questions?</span></div><div class="project-tags"><span>SQL</span><span>JOIN</span><span>GROUP BY</span><span>HAVING</span><span>CASE WHEN</span></div><div class="project-detail"><b>Work demonstrated</b><span>Queries using JOINs, GROUP BY, HAVING, CASE WHEN and subqueries.</span></div><a class="project-link" href="https://github.com/uditmalhotra439-ux" target="_blank" rel="noopener noreferrer">Explore my GitHub profile ↗</a></article>
+        <article class="project-card reveal"><div class="project-top"><span class="project-type">Business strategy · Case study</span><span class="project-number">PROJECT 04</span></div><h3>Naturals Bridal Beauty Platform Strategy</h3><p>A strategy proposal exploring a trusted marketplace concept connecting salons and independent makeup artists.</p><div class="project-detail"><b>Business question</b><span>How might a platform concept connect customers with relevant bridal beauty service providers?</span></div><div class="project-tags"><span>BUSINESS STRATEGY</span><span>RESEARCH</span><span>PLATFORM CONCEPT</span></div><div class="project-detail"><b>Work demonstrated</b><span>Business framing and strategic thinking. This is presented as a strategy case study, not a completed data-analysis deployment.</span></div></article>
       </div>
+      <p class="project-note">Project descriptions are intentionally limited to work documented in my CV and existing portfolio. Detailed datasets, screenshots and repository links can be added as each project is published.</p>
+    </div></section>
 
-      <div class="project-list">
-
-        <article class="project-card featured">
-          <div class="project-number">PROJECT / 01</div>
-
-          <div class="project-content">
-            <div class="project-tags">
-              <span>EXCEL</span>
-              <span>DASHBOARD</span>
-              <span>SALES ANALYSIS</span>
-            </div>
-
-            <h3>Excel Sales Performance Dashboard</h3>
-
-            <p>
-              Built a dashboard using PivotTables and charts
-              to analyse sales, profit and profit margin by
-              region, category and sub-category. Identified
-              top- and bottom-performing segments to support
-              business decision-making.
-            </p>
-
-            <div class="project-bottom">
-              <span>Excel · PivotTables · Charts</span>
-              <a href="#contact">PROJECT DETAILS ↗</a>
-            </div>
-          </div>
-
-          <div class="project-visual strategy-visual">
-            <div class="node n1">SALES</div>
-            <div class="node n2">PROFIT</div>
-            <div class="node n3">REGION</div>
-            <div class="node n4">INSIGHT</div>
-            <div class="connector"></div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-number">PROJECT / 02</div>
-
-          <div class="project-content">
-            <div class="project-tags">
-              <span>EXCEL</span>
-              <span>POWER QUERY</span>
-              <span>REPORTING</span>
-            </div>
-
-            <h3>Excel Data Preparation & Reporting</h3>
-
-            <p>
-              Cleaned and structured raw datasets using Power Query,
-              formulas and PivotTables, including duplicate removal,
-              missing-value checks and standardisation. Produced
-              summary reports and charts from the prepared data.
-            </p>
-
-            <div class="project-bottom">
-              <span>Data cleaning · Power Query · Reports</span>
-              <a href="#contact">PROJECT DETAILS ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-number">PROJECT / 03</div>
-
-          <div class="project-content">
-            <div class="project-tags">
-              <span>SQL</span>
-              <span>QUERYING</span>
-            </div>
-
-            <h3>SQL Query Practice</h3>
-
-            <p>
-              Wrote queries to filter, join, group and summarise
-              records using JOINs, GROUP BY, HAVING, CASE WHEN
-              and subqueries.
-            </p>
-
-            <div class="project-bottom">
-              <span>SQL · Query practice</span>
-              <a href="https://github.com/uditmalhotra439-ux"
-                 target="_blank" rel="noopener">
-                GITHUB PROFILE ↗
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-number">PROJECT / 04</div>
-
-          <div class="project-content">
-            <div class="project-tags">
-              <span>BUSINESS STRATEGY</span>
-              <span>CASE STUDY</span>
-            </div>
-
-            <h3>Naturals Bridal Beauty Platform Strategy</h3>
-
-            <p>
-              A strategic proposal exploring a trusted bridal
-              beauty marketplace connecting salons and independent
-              makeup artists. This case study is included as
-              additional portfolio work.
-            </p>
-
-            <div class="project-bottom">
-              <span>Business research · Strategy</span>
-              <a href="Naturals_Bridal_Beauty_Strategy_12_Slide.pdf"
-                 target="_blank" rel="noopener">
-                VIEW PRESENTATION ↗
-              </a>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- FREELANCE EXPERIENCE -->
-    <section class="section" id="experience">
-      <div class="section-label">04 / FREELANCE EXPERIENCE</div>
-
-      <div class="section-heading">
-        <h2 class="section-title">
-          Applying skills to<br>
-          <span class="muted">practical work.</span>
-        </h2>
-        <p>
-          Independent freelance activity focused on spreadsheet
-          support and data preparation.
-        </p>
-      </div>
-
+    <section class="section" id="experience"><div class="container">
+      <div class="section-heading reveal"><div><div class="section-index">04 / EXPERIENCE & EDUCATION</div><h2 class="section-title">My learning<br>and professional journey.</h2></div><p class="section-intro">The academic foundation and early independent work behind my interest in business analytics.</p></div>
       <div class="timeline">
-        <div class="timeline-item">
-          <span class="timeline-date">OCT 2026 – PRESENT</span>
-          <div>
-            <h3>Excel Data Cleaning & Formatting</h3>
-            <p>Freelance · Fiverr</p>
-            <small>
-              Launched a gig offering spreadsheet cleaning,
-              formatting, duplicate removal and missing-value checks.
-              Completed identity verification and onboarding to work
-              as an independent freelancer on an international marketplace.
-            </small>
-          </div>
-        </div>
+        <article class="timeline-item reveal"><div class="timeline-date">OCTOBER 2026 — PRESENT</div><h3>Excel Data Cleaning & Formatting · Fiverr</h3><div class="subline">Independent freelance initiative</div><p>Launched a service offering spreadsheet formatting, duplicate removal and missing-value checks. This is newly launched; no client outcomes or completed projects are claimed.</p></article>
+        <article class="timeline-item reveal"><div class="timeline-date">2026 — PRESENT</div><h3>MBA · Business Analytics</h3><div class="subline">Lovely Professional University (LPU) · Jalandhar, India</div><p>Currently pursuing an MBA in Business Analytics. Awarded a 40% LPUNEST scholarship.</p></article>
+        <article class="timeline-item reveal"><div class="timeline-date">2022 — 2025</div><h3>Bachelor of Business Administration</h3><div class="subline">Gitarattan International Business School · IP University</div><p>Completed undergraduate studies in business administration.</p></article>
+        <article class="timeline-item reveal"><div class="timeline-date">AUGUST 2024</div><h3>National Service Scheme (NSS)</h3><div class="subline">Leadership & community participation</div><p>Participated in the Independence Day flag-hoisting ceremony at the Red Fort and “Viksit Bharat 2047 / MyBharat” theme activities (1–15 August 2024).</p></article>
       </div>
-    </section>
+    </div></section>
 
-    <!-- EDUCATION -->
-    <section class="section journey" id="journey">
-      <div class="section-label">05 / EDUCATION</div>
-
-      <h2 class="section-title">
-        Academic <span class="muted">foundation.</span>
-      </h2>
-
-      <div class="timeline">
-
-        <div class="timeline-item">
-          <span class="timeline-date">2026 – PRESENT</span>
-          <div>
-            <h3>MBA, Business Analytics</h3>
-            <p>Lovely Professional University (LPU), Jalandhar</p>
-            <small>LPUNEST Scholarship: 40%</small>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <span class="timeline-date">2022 – 2025</span>
-          <div>
-            <h3>Bachelor of Business Administration</h3>
-            <p>
-              Gitarattan International Business School · IP University
-            </p>
-          </div>
-        </div>
-
+    <section class="section" id="certifications"><div class="container">
+      <div class="section-heading reveal"><div><div class="section-index">05 / CONTINUOUS LEARNING</div><h2 class="section-title">Certifications &<br>continuous learning.</h2><p class="section-intro" style="margin-top:12px">9 credentials across analytics, programming and business.</p></div><p class="section-intro">A curated record of structured learning that supports my growing toolkit in data analysis and business analytics.</p></div>
+      <div class="cert-grid">
+        <article class="cert-card reveal"><div class="cert-visual"><span class="cert-visual-icon">▥</span><span class="cert-visual-label">DATA VISUALISATION</span><span class="cert-visual-mark">01</span></div><div class="cert-body"><div class="cert-provider">LinkedIn Learning · Dec 2026</div><h3>Data Visualization with Matplotlib and Seaborn</h3><p class="cert-meta">7h 26m · Python · Matplotlib · Seaborn</p><div class="cert-links"><a class="cert-link" href="certificates/Data_Visualization_Matplotlib_Seaborn.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div></div></article>
+        <article class="cert-card reveal"><div class="cert-visual"><span class="cert-visual-icon">▤</span><span class="cert-visual-label">BUSINESS INTELLIGENCE</span><span class="cert-visual-mark">02</span></div><div class="cert-body"><div class="cert-provider">LinkedIn Learning · Dec 2026</div><h3>Power BI Data Visualization and Dashboard Tips, Tricks, and Techniques</h3><p class="cert-meta">3h 09m · Power BI · Dashboards</p><div class="cert-links"><a class="cert-link" href="certificates/Power_BI_Data_Visualization_Dashboards.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div></div></article>
+        <article class="cert-card reveal"><div class="cert-visual"><span class="cert-visual-icon">⌘</span><span class="cert-visual-label">DATA ANALYSIS</span><span class="cert-visual-mark">03</span></div><div class="cert-body"><div class="cert-provider">LinkedIn Learning · Dec 2026</div><h3>Data Analysis with Python and Pandas</h3><p class="cert-meta">13h 32m · Python · Pandas</p><div class="cert-links"><a class="cert-link" href="certificates/Data_Analysis_Python_Pandas.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div></div></article>
+        <article class="cert-card reveal"><div class="cert-visual"><span class="cert-visual-icon">{ }</span><span class="cert-visual-label">PROGRAMMING</span><span class="cert-visual-mark">04</span></div><div class="cert-body"><div class="cert-provider">LinkedIn Learning · Nov 2026</div><h3>Introduction to Python: Learn How to Program Today with Python by Pearson</h3><p class="cert-meta">9h 36m · Python Programming</p><div class="cert-links"><a class="cert-link" href="certificates/Introduction_to_Python_Pearson.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div></div></article>
+        <article class="cert-card reveal"><div class="cert-visual"><span class="cert-visual-icon">⌗</span><span class="cert-visual-label">DATABASES & SQL</span><span class="cert-visual-mark">05</span></div><div class="cert-body"><div class="cert-provider">LinkedIn Learning · Oct 2026</div><h3>SQL Essential Training</h3><p class="cert-meta">4h 36m · Relational Databases · SQL</p><div class="cert-links"><a class="cert-link" href="certificates/SQL_Essential_Training.pdf" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div></div></article>
+        <article class="cert-card reveal"><div class="cert-visual"><span class="cert-visual-icon">▦</span><span class="cert-visual-label">SPREADSHEETS</span><span class="cert-visual-mark">06</span></div><div class="cert-body"><div class="cert-provider">Udemy · June 2026</div><h3>Microsoft Excel - Excel from Beginner to Advanced</h3><p class="cert-meta">22.5h · Credential ID: UC-c44c6184</p><div class="cert-links"><a class="cert-link" href="certificates/Microsoft_Excel_Beginner_to_Advanced.png" target="_blank" rel="noopener noreferrer">View certificate ↗</a></div></div></article>
+        <article class="cert-card reveal"><div class="cert-visual"><span class="cert-visual-icon">⌘</span><span class="cert-visual-label">SQL FUNDAMENTALS</span><span class="cert-visual-mark">07</span></div><div class="cert-body"><div class="cert-provider">Udemy</div><h3>The Complete SQL Bootcamp: Go from Zero to Hero</h3><p class="cert-meta">Course credential listed on CV</p><div class="cert-links"><span class="cert-link cert-link-muted">Credential details available on request</span></div></div></article>
+        <article class="cert-card reveal"><div class="cert-visual"><span class="cert-visual-icon">◎</span><span class="cert-visual-label">MARKETING</span><span class="cert-visual-mark">08</span></div><div class="cert-body"><div class="cert-provider">MOOC Certificate</div><h3>Integrated Marketing Communication</h3><p class="cert-meta">Business communication and marketing</p><div class="cert-links"><span class="cert-link cert-link-muted">Credential details available on request</span></div></div></article>
+        <article class="cert-card reveal"><div class="cert-visual"><span class="cert-visual-icon">↗</span><span class="cert-visual-label">DIGITAL BUSINESS</span><span class="cert-visual-mark">09</span></div><div class="cert-body"><div class="cert-provider">MOOC Certificate</div><h3>E-Business</h3><p class="cert-meta">Digital business fundamentals</p><div class="cert-links"><span class="cert-link cert-link-muted">Credential details available on request</span></div></div></article>
       </div>
-    </section>
+      <p class="cert-note">Certificate files are linked where available. Additional credential documents can be added as they are provided.</p>
+    </div></section>
 
-    <!-- CERTIFICATIONS -->
-    <section class="section">
-      <div class="section-label">06 / CERTIFICATIONS</div>
-
-      <div class="section-heading">
-        <h2 class="section-title">
-          Learning with <span class="muted">purpose.</span>
-        </h2>
-        <p>Certifications and courses listed in my current resume.</p>
+    <section class="section" id="contact"><div class="container">
+      <div class="contact-panel reveal"><div><div class="section-index">06 / GET IN TOUCH</div><h2>Let’s turn a business question into a data question.</h2><p>I’m open to conversations about Data Analyst and Business Analyst internships, entry-level opportunities and practical analytics projects.</p><div style="margin-top:22px"><a class="button button-primary" href="mailto:uditmalhotra439@gmail.com?subject=Request%20for%20CV">Request my CV ↗</a></div></div>
+        <div class="contact-links"><a class="contact-link" href="mailto:uditmalhotra439@gmail.com"><span>Email</span><strong>uditmalhotra439@gmail.com ↗</strong></a><a class="contact-link" href="https://www.linkedin.com/in/udit-malhotra-9ab65630" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>Connect with me ↗</strong></a><a class="contact-link" href="https://github.com/uditmalhotra439-ux" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>View my repositories ↗</strong></a><a class="contact-link" href="tel:+918700861022"><span>Phone</span><strong>+91 87008 61022 ↗</strong></a></div>
       </div>
-
-      <div class="skill-grid">
-
-        <article class="skill-card">
-          <div class="skill-icon">SQL</div>
-          <h3>The Complete SQL Bootcamp</h3>
-          <p>Udemy</p>
-          <span class="skill-state">CERTIFICATION LISTED</span>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-icon">X</div>
-          <h3>Excel from Beginner to Advanced</h3>
-          <p>Udemy</p>
-          <span class="skill-state">CERTIFICATION LISTED</span>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-icon">LI</div>
-          <h3>SQL Essential Training</h3>
-          <p>LinkedIn Learning · October 2026</p>
-          <span class="skill-state">CERTIFICATION LISTED</span>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-icon">M</div>
-          <h3>Integrated Marketing Communication</h3>
-          <p>MOOC</p>
-          <span class="skill-state">CERTIFICATION LISTED</span>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-icon">E</div>
-          <h3>E-Business</h3>
-          <p>MOOC</p>
-          <span class="skill-state">CERTIFICATION LISTED</span>
-        </article>
-
-      </div>
-
-      <div class="cert-note">
-        <span class="note-mark">!</span>
-        <div>
-          <b>Certificate evidence</b>
-          <p>
-            Add certificate links or screenshots where available.
-            LinkedIn Learning course hours should be updated with
-            the actual completed total and proof.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- LEADERSHIP -->
-    <section class="section">
-      <div class="section-label">07 / LEADERSHIP & COMMUNITY</div>
-
-      <div class="section-heading">
-        <h2 class="section-title">
-          Participation beyond<br>
-          <span class="muted">the classroom.</span>
-        </h2>
-        <p>
-          Community participation and engagement through
-          the National Service Scheme.
-        </p>
-      </div>
-
-      <div class="timeline">
-        <div class="timeline-item">
-          <span class="timeline-date">1–15 AUGUST 2024</span>
-          <div>
-            <h3>National Service Scheme (NSS)</h3>
-            <p>Leadership & Community Participation</p>
-            <small>
-              Participated in the Independence Day flag-hoisting
-              ceremony at the Red Fort and in Viksit Bharat 2047 /
-              MyBharat theme activities.
-            </small>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="section contact" id="contact">
-      <div class="section-label">08 / CONNECT</div>
-
-      <h2 class="section-title">
-        Let's start a<br>
-        <span class="muted">conversation.</span>
-      </h2>
-
-      <p class="contact-text">
-        I am interested in entry-level opportunities in Data Analytics
-        and Business Analysis, and in connecting with professionals
-        working with data and business intelligence.
-      </p>
-
-      <div class="contact-links">
-        <a href="https://github.com/uditmalhotra439-ux"
-           target="_blank" rel="noopener">
-          GITHUB <span>↗</span>
-        </a>
-
-        <a href="https://www.linkedin.com/"
-           target="_blank" rel="noopener">
-          LINKEDIN <span>↗</span>
-        </a>
-
-        <a href="mailto:uditmalhotra439@gmail.com">
-          EMAIL <span>↗</span>
-        </a>
-
-        <a href="tel:+918700861022">
-          PHONE <span>↗</span>
-        </a>
-      </div>
-
-      <p class="footer-note">
-        © <span id="year"></span> UDIT MALHOTRA · BUILT WITH CURIOSITY & CODE
-      </p>
-    </section>
-
+    </div></section>
   </main>
 
-  <script src="script.js"></script>
+  <footer class="footer"><div class="container footer-inner"><span>© <span id="year">2026</span> Udit Malhotra · Built with curiosity and care.</span><a class="back-top" href="#home">BACK TO TOP ↑</a></div></footer>
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const navigation = document.querySelector('.nav-links');
+    menuButton.addEventListener('click', () => {
+      const isOpen = navigation.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+      menuButton.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+      menuButton.textContent = isOpen ? '×' : '☰';
+    });
+    navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navigation.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.setAttribute('aria-label', 'Open navigation');
+      menuButton.textContent = '☰';
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const revealItems = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {threshold: 0.12});
+      revealItems.forEach(item => observer.observe(item));
+    } else {
+      revealItems.forEach(item => item.classList.add('visible'));
+    }
+  </script>
+  <div class="lightbox" id="certLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-box">
+      <div class="lightbox-head">
+        <span id="lightboxTitle">Certificate</span>
+        <button class="lightbox-close" type="button" id="lightboxClose" aria-label="Close image">×</button>
+      </div>
+      <img class="lightbox-img" id="lightboxImg" src="" alt="">
+    </div>
+  </div>
+  <script>
+    const lightbox = document.getElementById('certLightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxTitle = document.getElementById('lightboxTitle');
+    const lightboxClose = document.getElementById('lightboxClose');
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      lightboxImg.src = '';
+    }
+    document.querySelectorAll('[data-zoom-img]').forEach(el => {
+      el.addEventListener('click', () => {
+        lightboxImg.src = el.getAttribute('data-zoom-img');
+        lightboxTitle.textContent = el.getAttribute('data-zoom-title') || 'Certificate';
+        lightboxImg.alt = lightboxTitle.textContent;
+        lightbox.classList.add('open');
+      });
+    });
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox(); });
+  </script>
 </body>
 </html>
-    
